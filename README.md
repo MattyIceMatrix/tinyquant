@@ -1,5 +1,7 @@
 # tinyquant
 
+[![ci](https://github.com/MattyIceMatrix/tinyquant/actions/workflows/ci.yml/badge.svg)](https://github.com/MattyIceMatrix/tinyquant/actions/workflows/ci.yml)
+
 **INT8 post-training quantization and an integer-only inference engine, both written from scratch — plus the benchmark that shows when quantizing is the wrong call.**
 
 No PyTorch, no TensorFlow, no ONNX Runtime, no TFLite. The trainer is NumPy, the
